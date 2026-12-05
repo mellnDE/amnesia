@@ -1,0 +1,182 @@
+# Vault Server – docker compose up -d
+# Danach im Browser: http://<server-ip>:5141 (erster Aufruf startet den Einrichtungsassistenten)
+
+services:
+  vault:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+      # Erscheint unter /api/v1/info; beim Release mit anheben (wie package.json).
+      args:
+        VERSION: "2.37.0"
+    image: vault-server:latest
+    container_name: vault-server
+    restart: unless-stopped
+    ports:
+      - "5141:5141"
+    environment:
+      TZ: Europe/Berlin
+      # Besitzer der Dateien in ./data (Standard 1000:1000; Unraid: siehe docker/unraid/)
+      # PUID: "1000"
+      # PGID: "1000"
+      # Optional: Admin ohne Einrichtungsassistent anlegen (nur beim allerersten Start)
+      # ADMIN_USERNAME: admin
+      # ADMIN_PASSWORD: bitte-aendern
+      # Hinter einem HTTPS-Reverse-Proxy:
+      # TRUST_PROXY: "true"
+      # COOKIE_SECURE: "true"
+      SANDBOX_SOCKET: /sandbox/run.sock
+      MODULE_RUNNER_SOCKET: /module-runner/run.sock
+      MODULE_PROXY_SOCKET: /module-proxy/proxy.sock
+      # Optional test/homelab mode: allow sharing personal Claude Code, Antigravity (Gemini), or ChatGPT subscription connections with all users
+      # AI_CLAUDE_SHARE_ALL: "1"
+      # AI_ANTIGRAVITY_SHARE_ALL: "1"
+      # AI_CHATGPT_SHARE_ALL: "1"
+    volumes:
+      # Datenbank und Vault-Ordner (/data/vaults/<id>, Vault-Einstellungen in /data/vaults/<id>/.vault)
+      - ./data:/data
+      - sandbox-sock:/sandbox
+      - module-runner-sock:/module-runner
+      - module-proxy-sock:/module-proxy
+
+  sandbox:
+    build:
+      context: ..
+      dockerfile: docker/sandbox/Dockerfile
+      args:
+        VERSION: "2.37.0"
+    image: vault-sandbox:latest
+    container_name: vault-sandbox
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    pids_limit: 128
+    cpus: 1.0
+    volumes:
+      - sandbox-sock:/sandbox
+
+  module-runner:
+    build:
+      context: ..
+      dockerfile: docker/module-runner/Dockerfile
+      args:
+        VERSION: "2.37.0"
+    image: vault-module-runner:latest
+    container_name: vault-module-runner
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    pids_limit: 128
+    cpus: 1.0
+    volumes:
+      - module-runner-sock:/module-runner
+      - module-proxy-sock:/module-proxy
+
+  # Optional: HTTPS per Caddy (docker compose --profile tls up -d), Domain in docker/Caddyfile eintragen
+  caddy:
+    profiles: ["tls"]
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on:
+      - vault
+
+  # Optional (Beta 2.18): Sprachdienste für den Live-Modus von Ask AI auf einer Nvidia-GPU. Ohne sie läuft die
+  # Sprache eingebaut im Container vault (Parakeet und Piper auf dem Prozessor, Modelle per Knopf im Admin).
+  # Start: docker compose --profile voice up -d
+  # Danach in Administration → KI → Live-Modus:
+  #   Spracherkennung „Sprachdienst“, Adresse http://voice:8000/v1, Modell deepdml/faster-whisper-large-v3-turbo-ct2
+  #   Sprachausgabe „Sprachdienst“, eigene Adresse http://voice-tts:8091/v1, Modell Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice,
+  #   Stimmen z. B. "vivian, ryan, serena, aiden"
+  # Die Modelle laden die Dienste beim ersten Start von Hugging Face (Cache in den Volumes).
+  #
+  # voice: speaches mit faster-whisper (Spracherkennung, rund 1,5 GB VRAM). Ohne GPU: Tag "-cpu", Abschnitt "deploy"
+  # weglassen und als Modell Systran/faster-whisper-small – oder gleich die eingebaute Erkennung nehmen.
+  voice:
+    profiles: ["voice"]
+    image: ghcr.io/speaches-ai/speaches:0.9.0-rc.3-cuda
+    restart: unless-stopped
+    environment:
+      PRELOAD_MODELS: '["deepdml/faster-whisper-large-v3-turbo-ct2"]'
+      WHISPER__COMPUTE_TYPE: int8_float16
+      STT_MODEL_TTL: "-1"
+      LOG_LEVEL: info
+    volumes:
+      - voice_models:/home/ubuntu/.cache/huggingface/hub
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+  # voice-tts: Qwen3-TTS (Apache-2.0) auf vLLM-Omni – natürliche Stimme, die dem Ton folgt, den das Modell wählt
+  # ("instructions"). Das Modell hat rund 2 Mrd. Parameter (BF16, gut 4 GB). vLLM reserviert je Stufe einen Anteil des
+  # GPU-Speichers (gpu_memory_utilization); die Werte unten sind ein Startpunkt für 16 GB neben Ollama und noch
+  # nicht gemessen. Startet der Dienst nicht ("not enough memory"), erst die Ollama-Modelle entladen oder die Anteile
+  # anpassen.
+  # Temperatur (2.18.1, R-2): Die ruhigere Stimme mit Temperatur 0,6 gilt nur für den eigenen Server docker/qwen-tts/
+  # (QWEN_TTS_TEMPERATURE). Für vLLM-Omni ist kein Sampling-Feld von /v1/audio/speech dokumentiert; Vault sendet
+  # deshalb keins, und Qwen3-TTS spricht hier mit der Vorgabe des Modells (0,9) – etwas wechselhafter in Stimmung und
+  # Tonhöhe. Wer es ruhiger will, nimmt docker/qwen-tts/.
+  voice-tts:
+    profiles: ["voice"]
+    image: vllm/vllm-omni:v0.30.0
+    restart: unless-stopped
+    command:
+      - vllm
+      - serve
+      - Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+      - --omni
+      - --port
+      - "8091"
+      - --trust-remote-code
+      - --enforce-eager
+      - --stage-overrides
+      - '{"0":{"gpu_memory_utilization":0.3},"1":{"gpu_memory_utilization":0.1}}'
+    ipc: host
+    volumes:
+      - voice_tts_models:/root/.cache/huggingface
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+
+volumes:
+  sandbox-sock:
+  module-runner-sock:
+  module-proxy-sock:
+  caddy_data:
+  voice_models:
+  voice_tts_models:

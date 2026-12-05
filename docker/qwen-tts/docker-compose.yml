@@ -1,0 +1,20 @@
+# Qwen3-TTS for the Vault live mode (faster-qwen3-tts, one process, streams while it speaks). NVIDIA GPU.
+# Start: docker compose up -d --build   (first start: model download ~4.5 GB, then CUDA graph warm-up)
+# In Vault: Administration → KI → Live-Modus → Sprachausgabe „Sprachdienst“, eigene Adresse http://<IP>:8091/v1,
+# Modell Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice, Stimmen z. B. "vivian, serena, aiden, ryan".
+services:
+  qwen-tts:
+    build: .
+    restart: unless-stopped
+    ports: ["8091:8091"]
+    environment:
+      QWEN_TTS_MODEL: Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice
+      # faster (streaming, CUDA graphs) or plain (reference package, whole sentence at once)
+      QWEN_TTS_ENGINE: faster
+      # codec steps per streamed piece (12 = 1 s of audio)
+      QWEN_TTS_CHUNK: "6"
+      QWEN_TTS_TEMPERATURE: "0.6"
+    volumes: ["models:/models"]
+    gpus: all
+volumes:
+  models:

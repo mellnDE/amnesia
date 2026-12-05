@@ -1,0 +1,6 @@
+# Ersetze notes.example.com durch deine Domain (oder z.B. "vault.home.arpa" mit "tls internal").
+notes.example.com {
+	encode zstd gzip
+	# WebSockets (/sync) werden von Caddy automatisch durchgereicht.
+	reverse_proxy vault:5141
+}

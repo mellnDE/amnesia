@@ -1,0 +1,56 @@
+filters: file.inFolder("Bücher")
+views:
+  - type: table
+    name: T
+    order:
+      - file.name
+      - autor
+      - seiten
+      - status
+  - type: cards
+    name: C
+    order:
+      - file.name
+      - autor
+  - type: list
+    name: L
+    order:
+      - file.name
+      - autor
+  - type: kanban
+    name: K
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Gelesen
+      - 
+      - In Arbeit
+      - Offen
+    order:
+      - file.name
+  - type: map
+    name: M
+    order:
+      - file.name
+    coordinates: note.ort
+  - type: table
+    name: Sicht
+    order:
+      - file.name
+      - autor
+    sort:
+      - property: autor
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Sicht 2
+    order:
+      - file.name
+      - autor
+    sort:
+      - property: autor
+        direction: ASC
+      - property: file.name
+        direction: ASC

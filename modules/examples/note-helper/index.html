@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notiz-Helfer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/api/v1/module-sdk/v1.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <h1 id="title">Notiz-Helfer</h1>
+    <p class="muted" id="subtitle">Erzeugt strukturierte Notizvorlagen im Backend und speichert sie direkt in einem Vault.</p>
+    <div class="card form" id="note-form">
+      <label class="field">
+        <span id="lbl-vault">Vault</span>
+        <select id="vault-select" required></select>
+      </label>
+      <label class="field">
+        <span id="lbl-path">Pfad</span>
+        <input id="note-path" type="text" value="Ideen/Schnellnotiz.md" required>
+      </label>
+      <label class="field">
+        <span id="lbl-body">Inhalt</span>
+        <textarea id="note-body" rows="5"></textarea>
+      </label>
+      <div class="actions">
+        <button type="button" class="btn" id="gen-btn">Impuls laden</button>
+        <button type="button" class="btn primary" id="save-btn">Notiz anlegen</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "_comment": "Test accounts for local development and E2E tests only (http://localhost:5141). Never use on a real server.",
+  "admin": { "username": "admin", "password": "dev-admin-pass-5141", "displayName": "Admin" },
+  "users": [
+    { "username": "lena", "password": "dev-lena-pass-5141", "displayName": "Lena" },
+    { "username": "tom", "password": "dev-tom-pass-5141", "displayName": "Tom" }
+  ]
+}

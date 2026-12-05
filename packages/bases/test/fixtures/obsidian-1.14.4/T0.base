@@ -1,0 +1,42 @@
+filters:
+  and:
+    - file.inFolder("Bücher")
+formulas:
+  f: seiten * 2
+  g: autor.lower()
+properties:
+  note.autor:
+    displayName: Autor:in
+  formula.f:
+    displayName: Doppelt
+views:
+  - type: table
+    name: Tabelle
+    order:
+      - file.name
+      - autor
+      - seiten
+      - formula.f
+    sort:
+      - property: seiten
+        direction: DESC
+      - property: formula.f
+        direction: ASC
+    summaries:
+      seiten: Sum
+      formula.f: Average
+    columnSize:
+      note.autor: 200
+  - type: cards
+    name: Karten
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Offen
+      - Gelesen
+    cardSize: 250
+  - type: list
+    name: Liste
+    filters: gelesen == true
+    limit: 5

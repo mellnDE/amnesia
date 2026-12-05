@@ -1,0 +1,39 @@
+{
+  "name": "vault-server",
+  "private": true,
+  "version": "2.37.0",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @vault/server & npm run dev --workspace @vault/web",
+    "build": "npm run build --workspace @vault/web && npm run build --workspace @vault/server",
+    "build:native-web": "npm run build:native --workspace @vault/web",
+    "start": "node apps/server/dist/server.js",
+    "typecheck": "tsc -p apps/server/tsconfig.json && tsc -p apps/web/tsconfig.json",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "test:e2e:parallel": "sh scripts/e2e-parallel.sh",
+    "module:pack": "tsx scripts/module-pack.ts",
+    "module:keygen": "tsx scripts/module-keygen.ts",
+    "check": "npm run typecheck && npm run test && npm run build && npm run test:e2e"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.4",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.0.3"
+  },
+  "overrides": {
+    "mermaid": {
+      "katex": "0.19.0"
+    }
+  }
+}

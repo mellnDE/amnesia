@@ -1,0 +1,379 @@
+formulas:
+  f0: autor
+  f1: AUTOR
+  f2: note.seiten
+  f3: note["gelesen"]
+  f4: fehlt
+  f5: Kategorie
+  f6: kategorie
+  f7: leer
+  f8: null_wert
+  f9: ja
+  f10: text
+  f11: mix
+  f12: file.name
+  f13: file.basename
+  f14: file.fullname
+  f15: file.path
+  f16: file.folder
+  f17: file.ext
+  f18: file.size
+  f19: file.tags
+  f20: file.links
+  f21: file.embeds
+  f22: file.backlinks
+  f23: file.properties
+  f24: file.file
+  f25: file.tags.length
+  f26: file.links.length
+  f27: file.backlinks.length
+  f28: file.hasTag("buch")
+  f29: file.hasTag("buch/kinder")
+  f30: file.hasTag("kinder")
+  f31: file.hasTag("Buch")
+  f32: file.hasTag("#klassiker", "x")
+  f33: file.hasTag("fantasy")
+  f34: file.inFolder("Bücher")
+  f35: file.inFolder("/Bücher/")
+  f36: file.inFolder("Bücher/Ältere Werke")
+  f37: file.inFolder("")
+  f38: file.inFolder("Büch")
+  f39: file.hasLink("Dune")
+  f40: file.hasLink(link("Momo"))
+  f41: file.hasLink("Nirgendwo")
+  f42: file.hasProperty("autor")
+  f43: file.hasProperty("Autor")
+  f44: file.hasProperty("leer")
+  f45: reihe
+  f46: reihe.asFile().name
+  f47: reihe == link("Dune Reihe")
+  f48: reihe == "Dune Reihe"
+  f49: reihe == "[[Dune Reihe]]"
+  f50: reihe.toString()
+  f51: verweise
+  f52: verweise[1]
+  f53: verweise.map(value.asFile().name)
+  f54: web
+  f55: web.isType("url")
+  f56: tags
+  f57: tags.contains("buch")
+  f58: tags.contains("#buch")
+  f59: tags.containsAny("x", "scifi")
+  f60: tags.join("|")
+  f61: datum
+  f62: datum.year
+  f63: datum.month
+  f64: datum.day
+  f65: zeit
+  f66: zeit.hour
+  f67: zeit.minute
+  f68: datum.format("YYYY-MM-DD dddd")
+  f69: zeit.format("DD.MM.YY HH:mm")
+  f70: datum.time()
+  f71: zeit.date()
+  f72: datum + "1M"
+  f73: datum + "1 year"
+  f74: datum - "2w"
+  f75: datum + "1d"
+  f76: datum + "3h"
+  f77: datum + duration("P1DT2H")
+  f78: datum + "1 day 2 hours"
+  f79: datum < "2025-01-01"
+  f80: datum == "2025-05-01"
+  f81: datum > date("2024-06-01")
+  f82: date("20250102")
+  f83: date("202501021230")
+  f84: date("2025-13-01")
+  f85: date("nope")
+  f86: date(datum)
+  f87: duration("3d")
+  f88: duration("1M")
+  f89: duration("x")
+  f90: duration("3d").days
+  f91: duration("1M").months
+  f92: (date("2025-03-01") - date("2025-02-01")).days
+  f93: date("2025-03-01") - date("2025-02-01")
+  f94: seiten + 1
+  f95: seiten * 2
+  f96: seiten / 0
+  f97: -seiten
+  f98: seiten % 7
+  f99: seiten > 250
+  f100: seiten == 600
+  f101: seiten == "600"
+  f102: seiten < "1000"
+  f103: preis + 1
+  f104: preis * 2
+  f105: bewertung / seiten
+  f106: '"a" + 1'
+  f107: fehlt + "x"
+  f108: fehlt + 1
+  f109: "[1, 2] + [3]"
+  f110: 1 + true
+  f111: gelesen + 1
+  f112: "!gelesen"
+  f113: "!fehlt"
+  f114: gelesen && seiten
+  f115: fehlt || 0
+  f116: fehlt > 3
+  f117: fehlt == null
+  f118: fehlt == ""
+  f119: number("3.5")
+  f120: number("x")
+  f121: number(true)
+  f122: number(datum)
+  f123: number(seiten)
+  f124: list(autor)
+  f125: list(liste)
+  f126: list(fehlt)
+  f127: link("Faust")
+  f128: link("Faust", "Anzeige")
+  f129: link("https://x.org")
+  f130: link(file.file)
+  f131: file("Bücher/Faust.md").name
+  f132: file("Faust").basename
+  f133: file("gibts nicht")
+  f134: image("cover.png")
+  f135: icon("star")
+  f136: html("<b>x</b>")
+  f137: escapeHTML("<a & \"b\">")
+  f138: if(gelesen, "ja", "nein")
+  f139: if(fehlt, 1)
+  f140: max(1, 5, 3)
+  f141: min(seiten, 100)
+  f142: max()
+  f143: autor.lower()
+  f144: autor.title()
+  f145: '"hallo WELT foo".title()'
+  f146: autor.contains("ERB")
+  f147: autor.contains("")
+  f148: autor.containsAll("fr", "her")
+  f149: autor.startsWith("Fr")
+  f150: autor.endsWith("x")
+  f151: autor.split(" ")
+  f152: autor.split(" ", 1)
+  f153: autor.split(/e/)
+  f154: autor.replace("e", "E")
+  f155: autor.replace(/e/g, "E")
+  f156: autor.slice(1, 3)
+  f157: autor.slice(-3)
+  f158: autor.repeat(2)
+  f159: autor.reverse()
+  f160: autor.trim()
+  f161: autor.length
+  f162: autor[0]
+  f163: autor.isEmpty()
+  f164: '"".isEmpty()'
+  f165: autor.contains(5)
+  f166: (10 / 3).round(2)
+  f167: (2.5).round()
+  f168: (2.5).toFixed(2)
+  f169: (-3).abs()
+  f170: (1.2).ceil()
+  f171: (1.8).floor()
+  f172: seiten.isEmpty()
+  f173: seiten.toString()
+  f174: liste.sort()
+  f175: liste.reverse()
+  f176: liste.unique()
+  f177: liste.sum()
+  f178: liste.mean()
+  f179: liste.median()
+  f180: liste.min()
+  f181: liste.max()
+  f182: liste.stddev()
+  f183: liste.join(", ")
+  f184: liste.length
+  f185: liste[0]
+  f186: liste[-1]
+  f187: liste.slice(1)
+  f188: liste.flat()
+  f189: liste.isEmpty()
+  f190: liste.contains(2)
+  f191: liste.contains("2")
+  f192: liste.containsAll(1, 2)
+  f193: liste.containsAny([5, 2])
+  f194: liste.filter(value > 1)
+  f195: liste.map(value * index)
+  f196: liste.reduce(acc + value, 10)
+  f197: liste.earliest()
+  f198: "[datum, zeit].latest()"
+  f199: "[[1], [2, [3]]].flat()"
+  f200: mix.sum()
+  f201: mix.mean()
+  f202: mix.join("-")
+  f203: mix.unique()
+  f204: file.properties.keys()
+  f205: file.properties.values().length
+  f206: file.properties.isEmpty()
+  f207: file.properties.filter(key == "autor")
+  f208: file.properties.map(key)
+  f209: seiten.isType("number")
+  f210: seiten.isType("string")
+  f211: reihe.isType("link")
+  f212: reihe.isType("string")
+  f213: tags.isType("list")
+  f214: fehlt.isType("null")
+  f215: datum.isType("date")
+  f216: file.isType("file")
+  f217: autor.isTruthy()
+  f218: '"".isTruthy()'
+  f219: liste.isTruthy()
+  f220: /^Fr/.matches(autor)
+  f221: tags[0].matches("buch")
+  f222: formula.f_doppelt
+  f223: formula.f_basis
+  f224: formula.gibtsnicht
+  f225: gibtsnicht()
+  f226: autor.gibtsnicht()
+  f227: autor.feld
+  f228: this
+  f229: this.file.name
+  f230: this.autor
+  f_basis: seiten * 2
+  f_doppelt: formula.f_basis + 1
+views:
+  - type: table
+    name: V1
+    order:
+      - file.name
+      - autor
+      - seiten
+  - type: table
+    name: V2
+    filters:
+      and:
+        - file.inFolder("Bücher")
+    sort:
+      - property: seiten
+        direction: DESC
+    order:
+      - file.name
+      - seiten
+  - type: table
+    name: V3
+    sort:
+      - property: bewertung
+        direction: ASC
+      - property: file.name
+        direction: DESC
+    order:
+      - file.name
+      - bewertung
+  - type: table
+    name: V4
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - file.name
+      - status
+  - type: cards
+    name: V5
+    groupBy:
+      property: tags
+      direction: DESC
+    limit: 4
+    order:
+      - file.name
+      - tags
+  - type: table
+    name: V6
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - Offen
+      - Gibts
+      - Gelesen
+    order:
+      - file.name
+      - status
+  - type: table
+    name: V7
+    filters:
+      or:
+        - gelesen == true
+        - not:
+            - autor == "Goethe"
+            - file.ext == "md"
+    order:
+      - file.name
+  - type: table
+    name: V8
+    sort:
+      - property: datum
+        direction: DESC
+    filters: "!datum.isEmpty()"
+    order:
+      - file.name
+      - datum
+  - type: table
+    name: V9
+    sort:
+      - property: gelesen
+        direction: DESC
+      - property: formula.f_basis
+        direction: ASC
+    order:
+      - file.name
+      - gelesen
+  - type: table
+    name: V10
+    groupBy:
+      property: gelesen
+      direction: DESC
+    sort:
+      - property: preis
+        direction: ASC
+    order:
+      - file.name
+      - preis
+  - type: table
+    name: V13
+    filters:
+      and:
+        - file.inFolder("Neu/Ort")
+        - status == "Offen"
+        - file.hasTag("projekt")
+        - "!kunde.isEmpty()"
+        - prio >= 2
+        - kategorie.containsAny("a", "b")
+        - titel.startsWith("X")
+        - not:
+            - archiv == true
+        - or:
+            - farbe == "rot"
+            - farbe == "blau"
+    order:
+      - file.name
+      - status
+      - frist
+      - prio
+  - type: table
+    name: V14
+    filters:
+      and:
+        - file.folder == "Neu/Zwei"
+        - list(tags).contains("x")
+        - note["Mein Feld"] == 5
+        - datum == date("2025-01-02")
+        - ziel == link("Faust")
+    order:
+      - file.name
+  - type: kanban
+    name: V11
+    groupBy:
+      property: file.folder
+      direction: DESC
+    order:
+      - file.name
+  - type: table
+    name: V12
+    filters:
+      and:
+        - file.hasTag("buch")
+        - seiten > 250
+    order:
+      - file.name
+      - seiten

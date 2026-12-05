@@ -1,0 +1,33 @@
+{
+  "id": "dashboard",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "name": "Dashboard",
+  "i18n": { "en": { "name": "Dashboard" } },
+  "icon": "layout-dashboard",
+  "nav": { "order": 30 },
+  "routes": ["", "vault/:id"],
+  "slots": ["nav", "startWidget", "commands"],
+  "permissions": ["vaults:read", "notes:recent", "learn:read"],
+  "frontend": "index.html",
+  "widgets": [
+    {
+      "id": "overview",
+      "title": "Übersicht",
+      "i18n": { "en": { "title": "Overview" } },
+      "entry": "widget.html",
+      "defaultHeight": 220,
+      "minHeight": 140,
+      "maxHeight": 420
+    }
+  ],
+  "commands": [
+    {
+      "id": "open",
+      "title": "Dashboard öffnen",
+      "i18n": { "en": { "title": "Open dashboard" } },
+      "action": { "type": "route", "path": "" },
+      "scope": "global"
+    }
+  ]
+}

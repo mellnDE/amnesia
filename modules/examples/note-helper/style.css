@@ -1,0 +1,40 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--bg, #14151b);
+  color: var(--text, #e8e8ef);
+  font: 14px/1.5 var(--font-ui, system-ui, sans-serif);
+}
+.wrap { max-width: 640px; margin: 0 auto; padding: 20px 16px; }
+.wrap.compact { padding: 8px; max-width: none; }
+h1 { margin: 0 0 6px; font-size: 20px; }
+.muted { margin: 0 0 14px; color: var(--text-muted, #a0a0b0); }
+.card {
+  background: var(--bg-secondary, #1b1c24);
+  border: 1px solid var(--border, #2c2d38);
+  border-radius: var(--radius-lg, 12px);
+  padding: 14px;
+}
+.form { display: flex; flex-direction: column; gap: 10px; }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field span { font-size: 12px; color: var(--text-muted, #a0a0b0); }
+input, select, textarea {
+  font: inherit;
+  color: var(--text, #e8e8ef);
+  background: var(--bg-elevated, #23242e);
+  border: 1px solid var(--border, #2c2d38);
+  border-radius: var(--radius-md, 8px);
+  padding: 6px 8px;
+}
+.actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.btn {
+  font: inherit;
+  color: var(--text, inherit);
+  background: var(--bg-elevated, #23242e);
+  border: 1px solid var(--border, #2c2d38);
+  border-radius: var(--radius-md, 8px);
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.btn.primary { background: var(--accent, #7c6cff); color: var(--accent-contrast, #fff); border-color: transparent; }
+.status { margin: 0; min-height: 1.4em; font-size: 12.5px; color: var(--text-muted, #a0a0b0); }

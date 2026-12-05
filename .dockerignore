@@ -1,0 +1,19 @@
+**/node_modules
+**/dist
+**/dist-native
+data
+docker/data
+test-results
+playwright-report
+.git
+.claude
+**/.DS_Store
+# Not needed to build the images (2.24): keeps the context small and test data, backups and credentials out of it.
+.testserver
+release
+apps/native
+e2e
+docs
+scripts
+apps/server/test
+**/*.env

@@ -1,0 +1,2066 @@
+{
+"formula.f0": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f1": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f2": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f3": [
+"===is",
+"!==is not"
+],
+"formula.f4": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f5": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f6": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f7": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f8": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f9": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f10": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f11": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f12": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f13": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f14": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f15": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f16": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f17": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f18": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f19": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f20": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f21": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f22": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f23": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f24": [
+"haslink=links to",
+"infolder=in folder",
+"hastag=has tag",
+"hasproperty=has property",
+"!haslink=does not link to",
+"!infolder=is not in folder",
+"!hastag=does not have tag",
+"!hasproperty=does not have property"
+],
+"formula.f25": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f26": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f27": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f28": [
+"===is",
+"!==is not"
+],
+"formula.f29": [
+"===is",
+"!==is not"
+],
+"formula.f30": [
+"===is",
+"!==is not"
+],
+"formula.f31": [
+"===is",
+"!==is not"
+],
+"formula.f32": [
+"===is",
+"!==is not"
+],
+"formula.f33": [
+"===is",
+"!==is not"
+],
+"formula.f34": [
+"===is",
+"!==is not"
+],
+"formula.f35": [
+"===is",
+"!==is not"
+],
+"formula.f36": [
+"===is",
+"!==is not"
+],
+"formula.f37": [
+"===is",
+"!==is not"
+],
+"formula.f38": [
+"===is",
+"!==is not"
+],
+"formula.f39": [
+"===is",
+"!==is not"
+],
+"formula.f40": [
+"===is",
+"!==is not"
+],
+"formula.f41": [
+"===is",
+"!==is not"
+],
+"formula.f42": [
+"===is",
+"!==is not"
+],
+"formula.f43": [
+"===is",
+"!==is not"
+],
+"formula.f44": [
+"===is",
+"!==is not"
+],
+"formula.f45": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f46": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f47": [
+"===is",
+"!==is not"
+],
+"formula.f48": [
+"===is",
+"!==is not"
+],
+"formula.f49": [
+"===is",
+"!==is not"
+],
+"formula.f50": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f51": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f52": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f53": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f54": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f55": [
+"===is",
+"!==is not"
+],
+"formula.f56": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f57": [
+"===is",
+"!==is not"
+],
+"formula.f58": [
+"===is",
+"!==is not"
+],
+"formula.f59": [
+"===is",
+"!==is not"
+],
+"formula.f60": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f61": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f62": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f63": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f64": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f65": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f66": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f67": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f68": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f69": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f70": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f71": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f72": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f73": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f74": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f75": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f76": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f77": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f78": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f79": [
+"===is",
+"!==is not"
+],
+"formula.f80": [
+"===is",
+"!==is not"
+],
+"formula.f81": [
+"===is",
+"!==is not"
+],
+"formula.f82": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f83": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f84": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f85": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f86": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f87": [
+"===is",
+"!==is not"
+],
+"formula.f88": [
+"===is",
+"!==is not"
+],
+"formula.f89": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f90": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f91": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f92": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f93": [
+"===is",
+"!==is not"
+],
+"formula.f94": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f95": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f96": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f97": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f98": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f99": [
+"===is",
+"!==is not"
+],
+"formula.f100": [
+"===is",
+"!==is not"
+],
+"formula.f101": [
+"===is",
+"!==is not"
+],
+"formula.f102": [
+"===is",
+"!==is not"
+],
+"formula.f103": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f104": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f105": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f106": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f107": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f108": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f109": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f110": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f111": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f112": [
+"===is",
+"!==is not"
+],
+"formula.f113": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f114": [
+"===is",
+"!==is not"
+],
+"formula.f115": [
+"===is",
+"!==is not"
+],
+"formula.f116": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f117": [
+"===is",
+"!==is not"
+],
+"formula.f118": [
+"===is",
+"!==is not"
+],
+"formula.f119": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f120": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f121": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f122": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f123": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f124": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f125": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f126": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f127": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"linksto=linksTo",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of",
+"!linksto=linksTo"
+],
+"formula.f128": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"linksto=linksTo",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of",
+"!linksto=linksTo"
+],
+"formula.f129": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f130": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"linksto=linksTo",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of",
+"!linksto=linksTo"
+],
+"formula.f131": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f132": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f133": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f134": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f135": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f136": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f137": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f138": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f139": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f140": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f141": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f142": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f143": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f144": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f145": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f146": [
+"===is",
+"!==is not"
+],
+"formula.f147": [
+"===is",
+"!==is not"
+],
+"formula.f148": [
+"===is",
+"!==is not"
+],
+"formula.f149": [
+"===is",
+"!==is not"
+],
+"formula.f150": [
+"===is",
+"!==is not"
+],
+"formula.f151": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f152": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f153": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f154": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f155": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f156": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f157": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f158": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f159": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f160": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f161": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f162": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f163": [
+"===is",
+"!==is not"
+],
+"formula.f164": [
+"===is",
+"!==is not"
+],
+"formula.f165": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f166": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f167": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f168": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f169": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f170": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f171": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f172": [
+"===is",
+"!==is not"
+],
+"formula.f173": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f174": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f175": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f176": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f177": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f178": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f179": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f180": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f181": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f182": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f183": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f184": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f185": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f186": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f187": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f188": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f189": [
+"===is",
+"!==is not"
+],
+"formula.f190": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f191": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f192": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f193": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f194": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f195": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f196": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f197": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f198": [
+"===on",
+"!==not on",
+"<=before",
+"<==on or before",
+">=after",
+">==on or after",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f199": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f200": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f201": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f202": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f203": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f204": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f205": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f206": [
+"===is",
+"!==is not"
+],
+"formula.f207": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f208": [
+"===is exactly",
+"!==is not exactly",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f209": [
+"===is",
+"!==is not"
+],
+"formula.f210": [
+"===is",
+"!==is not"
+],
+"formula.f211": [
+"===is",
+"!==is not"
+],
+"formula.f212": [
+"===is",
+"!==is not"
+],
+"formula.f213": [
+"===is",
+"!==is not"
+],
+"formula.f214": [
+"===is",
+"!==is not"
+],
+"formula.f215": [
+"===is",
+"!==is not"
+],
+"formula.f216": [
+"===is",
+"!==is not"
+],
+"formula.f217": [
+"===is",
+"!==is not"
+],
+"formula.f218": [
+"===is",
+"!==is not"
+],
+"formula.f219": [
+"===is",
+"!==is not"
+],
+"formula.f220": [
+"===is",
+"!==is not"
+],
+"formula.f221": [
+"===is",
+"!==is not"
+],
+"formula.f222": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f223": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f224": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f225": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f226": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f227": [
+"===is",
+"!==is not",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f228": [
+"haslink=links to",
+"infolder=in folder",
+"hastag=has tag",
+"hasproperty=has property",
+"!haslink=does not link to",
+"!infolder=is not in folder",
+"!hastag=does not have tag",
+"!hasproperty=does not have property"
+],
+"formula.f229": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f230": [
+"===is",
+"!==is not",
+"startswith=starts with",
+"endswith=ends with",
+"isempty=is empty",
+"contains=contains",
+"containsany=contains any of",
+"containsall=contains all of",
+"!startswith=does not start with",
+"!endswith=does not end with",
+"!isempty=is not empty",
+"!contains=does not contain",
+"!containsany=does not contain any of",
+"!containsall=does not contain all of"
+],
+"formula.f_basis": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+],
+"formula.f_doppelt": [
+"====",
+"!==≠",
+"<=<",
+"<==≤",
+">=>",
+">==≥",
+"isempty=is empty",
+"!isempty=is not empty"
+]
+}

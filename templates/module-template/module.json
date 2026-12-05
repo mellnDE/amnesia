@@ -1,0 +1,11 @@
+{
+  "id": "mein-modul",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "name": "Mein Modul",
+  "i18n": { "en": { "name": "My module" } },
+  "icon": "puzzle",
+  "nav": { "order": 50 },
+  "permissions": ["vaults:read"],
+  "frontend": "index.html"
+}

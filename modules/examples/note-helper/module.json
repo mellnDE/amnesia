@@ -1,0 +1,41 @@
+{
+  "id": "note-helper",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "name": "Notiz-Helfer",
+  "i18n": { "en": { "name": "Note helper" } },
+  "icon": "sparkles",
+  "nav": { "order": 40 },
+  "routes": [""],
+  "slots": ["nav", "startWidget", "commands"],
+  "permissions": ["vaults:read", "notes:write"],
+  "frontend": "index.html",
+  "backend": "backend/index.mjs",
+  "widgets": [
+    {
+      "id": "quick-note",
+      "title": "Schnellnotiz",
+      "i18n": { "en": { "title": "Quick note" } },
+      "entry": "widget.html",
+      "defaultHeight": 200,
+      "minHeight": 140,
+      "maxHeight": 360
+    }
+  ],
+  "commands": [
+    {
+      "id": "open",
+      "title": "Notiz-Helfer öffnen",
+      "i18n": { "en": { "title": "Open note helper" } },
+      "action": { "type": "route", "path": "" },
+      "scope": "global"
+    },
+    {
+      "id": "prompt",
+      "title": "Tagesimpuls erzeugen",
+      "i18n": { "en": { "title": "Generate daily prompt" } },
+      "action": { "type": "backend", "method": "prompt" },
+      "scope": "vault"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+node_modules
+dist
+data
+*.log
+.DS_Store
+test-results
+playwright-report
+apps/native/src-tauri/target
+apps/native/src-tauri/gen
+apps/web/dist-native
+release
+.testserver
+
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Local tooling, IDE & build artifacts
+.claude/
+.vscode/
+.idea/
+review-bundle/
+coverage/
+*.tsbuildinfo

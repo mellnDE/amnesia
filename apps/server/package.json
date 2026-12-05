@@ -1,0 +1,41 @@
+{
+  "name": "@vault/server",
+  "version": "2.37.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/main.ts",
+    "build": "node build.mjs",
+    "start": "node dist/server.js"
+  },
+  "devDependencies": {
+    "@hocuspocus/provider": "^4.7.0",
+    "esbuild": "^0.28.2"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.2",
+    "@fastify/cors": "^11.3.0",
+    "@fastify/multipart": "^10.1.2",
+    "@fastify/rate-limit": "^11.2.0",
+    "@fastify/static": "^10.1.5",
+    "@hocuspocus/server": "^4.7.0",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@node-rs/argon2": "^2.2.1",
+    "@vault/bases": "*",
+    "@vault/markdown": "*",
+    "@vault/shared": "*",
+    "chokidar": "^5.0.0",
+    "crossws": "^0.4.12",
+    "fastify": "^5.12.5",
+    "fflate": "^0.8.3",
+    "mammoth": "^1.13.0",
+    "parse5": "^7.3.0",
+    "playwright-core": "^1.63.0",
+    "sharp": "^0.35.5",
+    "sherpa-onnx-node": "1.13.8",
+    "unpdf": "^1.8.1",
+    "yaml": "^2.8.1",
+    "yjs": "^13.6.33",
+    "zod": "^4.6.5"
+  }
+}

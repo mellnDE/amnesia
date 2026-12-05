@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<!-- Live mode (2.18 beta): spoken conversations and showing things to the AI. -->
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Vault braucht das Mikrofon für Gespräche im Live-Modus von Ask AI.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Vault braucht die Kamera, wenn du der KI im Live-Modus etwas zeigst.</string>
+</dict>
+</plist>

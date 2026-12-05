@@ -1,0 +1,195 @@
+[
+ [
+  "note.autor",
+  "==",
+  false,
+  "Goethe",
+  "autor == \"Goethe\""
+ ],
+ [
+  "note.autor",
+  "!=",
+  false,
+  "x",
+  "autor != \"x\""
+ ],
+ [
+  "note.bewertung",
+  ">",
+  false,
+  4,
+  "bewertung > 4"
+ ],
+ [
+  "note.bewertung",
+  "<=",
+  false,
+  2.5,
+  "bewertung <= 2.5"
+ ],
+ [
+  "note.gelesen",
+  "==",
+  false,
+  true,
+  "gelesen == true"
+ ],
+ [
+  "note.datum",
+  ">=",
+  false,
+  "2025-01-01",
+  "datum >= \"2025-01-01\""
+ ],
+ [
+  "note.zeit",
+  "<",
+  false,
+  "2025-01-01T10:00",
+  "ERR Unsupported operator"
+ ],
+ [
+  "note.autor",
+  "contains",
+  false,
+  "her",
+  "autor.contains(\"her\")"
+ ],
+ [
+  "note.autor",
+  "contains",
+  true,
+  "her",
+  "!autor.contains(\"her\")"
+ ],
+ [
+  "note.autor",
+  "startswith",
+  false,
+  "F",
+  "autor.startsWith(\"F\")"
+ ],
+ [
+  "note.autor",
+  "endswith",
+  true,
+  "e",
+  "!autor.endsWith(\"e\")"
+ ],
+ [
+  "note.autor",
+  "isempty",
+  false,
+  null,
+  "autor.isEmpty()"
+ ],
+ [
+  "note.autor",
+  "isempty",
+  true,
+  null,
+  "!autor.isEmpty()"
+ ],
+ [
+  "note.liste",
+  "contains",
+  false,
+  "a",
+  "liste.contains(\"a\")"
+ ],
+ [
+  "note.liste",
+  "containsany",
+  false,
+  [
+   "a",
+   "b"
+  ],
+  "liste.containsAny(\"a\", \"b\")"
+ ],
+ [
+  "note.liste",
+  "containsall",
+  true,
+  [
+   "a",
+   "b"
+  ],
+  "!liste.containsAll(\"a\", \"b\")"
+ ],
+ [
+  "file.file",
+  "hastag",
+  false,
+  [
+   "buch",
+   "x"
+  ],
+  "file.hasTag(\"buch\", \"x\")"
+ ],
+ [
+  "file.file",
+  "hastag",
+  true,
+  [
+   "x"
+  ],
+  "!file.hasTag(\"x\")"
+ ],
+ [
+  "file.file",
+  "infolder",
+  false,
+  "Bücher",
+  "file.inFolder(\"Bücher\")"
+ ],
+ [
+  "file.file",
+  "haslink",
+  false,
+  "[[Dune]]",
+  "file.hasLink(link(\"Dune\"))"
+ ],
+ [
+  "file.file",
+  "hasproperty",
+  false,
+  "autor",
+  "file.hasProperty(\"autor\")"
+ ],
+ [
+  "file.name",
+  "==",
+  false,
+  "Dune",
+  "file.name == \"Dune\""
+ ],
+ [
+  "file.size",
+  ">",
+  false,
+  100,
+  "file.size > 100"
+ ],
+ [
+  "file.mtime",
+  ">",
+  false,
+  "2025-01-01T00:00",
+  "file.mtime > \"2025-01-01T00:00\""
+ ],
+ [
+  "note.reihe",
+  "==",
+  false,
+  "[[Dune Reihe]]",
+  "reihe == link(\"Dune Reihe\")"
+ ],
+ [
+  "note.Kategorie",
+  "==",
+  false,
+  "Roman",
+  "Kategorie == \"Roman\""
+ ]
+]

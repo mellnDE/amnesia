@@ -1,0 +1,35 @@
+filters: file.inFolder("Orte")
+views:
+  - type: map
+    name: M1
+    order:
+      - file.name
+    coordinates: note.ort
+    markerIcon: note.symbol
+    markerColor: note.farbe
+  - type: map
+    name: M2
+    coordinates: ort
+    center: "[10, 20]"
+    defaultZoom: 7
+    minZoom: 3
+    maxZoom: 30
+    mapHeight: 50
+  - type: map
+    name: M3
+    coordinates: ort
+    center: 48.1, 11.5
+    defaultZoom: 0
+  - type: map
+    name: M4
+    coordinates: ort
+    center: this.ort
+    minZoom: 12
+    defaultZoom: 5
+    mapTiles:
+      - https://a/{z}/{x}/{y}.png
+      - "  "
+      - 3
+    mapTilesDark: https://style.json
+  - type: map
+    name: M5

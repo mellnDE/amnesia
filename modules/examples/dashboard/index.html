@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- The SDK first: it defines the global `vault`. -->
+  <script src="/api/v1/module-sdk/v1.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main class="dash" aria-busy="true">
+    <header class="dash-head">
+      <div>
+        <h1 id="hello">Dashboard</h1>
+        <p class="muted" id="today"></p>
+      </div>
+      <button type="button" class="btn" id="compact" aria-pressed="false">Kompakt</button>
+    </header>
+
+    <section class="card" id="learn" aria-labelledby="learn-title">
+      <h2 id="learn-title">Lernen</h2>
+      <div class="stats" id="learn-stats"></div>
+    </section>
+
+    <section class="card" id="vaults" aria-labelledby="vaults-title">
+      <h2 id="vaults-title">Vaults</h2>
+      <ul class="chips" id="vault-list"></ul>
+    </section>
+
+    <section class="card" id="recent" aria-labelledby="recent-title">
+      <h2 id="recent-title">Zuletzt geöffnet</h2>
+      <ul class="rows" id="recent-list"></ul>
+    </section>
+  </main>
+</body>
+</html>

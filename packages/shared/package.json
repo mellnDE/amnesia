@@ -1,0 +1,15 @@
+{
+  "name": "@vault/shared",
+  "version": "2.37.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./i18n-en": "./src/i18n-en.ts"
+  },
+  "dependencies": {
+    "zod": "^4.1.0"
+  }
+}

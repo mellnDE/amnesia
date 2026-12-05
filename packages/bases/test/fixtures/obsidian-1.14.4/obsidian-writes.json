@@ -1,0 +1,763 @@
+{
+ "writes": [
+  {
+   "op": {
+    "op": "sort",
+    "view": 0,
+    "prop": "note.autor",
+    "dir": "ASC"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: autor\n        direction: ASC\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "sort",
+    "view": 0,
+    "prop": "note.seiten",
+    "dir": "ASC"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: ASC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "sort",
+    "view": 0,
+    "prop": "note.seiten",
+    "dir": "NONE"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "sort",
+    "view": 2,
+    "prop": "file.mtime",
+    "dir": "DESC"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    sort:\n      - property: file.mtime\n        direction: DESC\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupBy",
+    "view": 0,
+    "g": {
+     "property": "note.status",
+     "direction": "DESC"
+    }
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    groupBy:\n      property: status\n      direction: DESC\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupBy",
+    "view": 1,
+    "g": {
+     "property": "note.status",
+     "direction": "DESC"
+    }
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: DESC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupBy",
+    "view": 1,
+    "g": {
+     "property": "note.autor",
+     "direction": "ASC"
+    }
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: autor\n      direction: ASC\n    groupOrder: []\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupBy",
+    "view": 1,
+    "g": null
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupOrder",
+    "view": 1,
+    "values": [
+     "Gelesen",
+     null,
+     "[[Faust]]"
+    ]
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Gelesen\n      - \n      - \"[[Faust]]\"\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "groupOrder",
+    "view": 1,
+    "values": null
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "order",
+    "view": 0,
+    "ids": [
+     "note.seiten",
+     "file.name",
+     "formula.g",
+     "note.file.x"
+    ]
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - seiten\n      - file.name\n      - formula.g\n      - note.file.x\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "summary",
+    "view": 0,
+    "prop": "note.autor",
+    "name": "Unique"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n      autor: Unique\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "summary",
+    "view": 0,
+    "prop": "note.seiten",
+    "name": null
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "limit",
+    "view": 0,
+    "limit": 10
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    limit: 10\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "limit",
+    "view": 2,
+    "limit": 0
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n"
+  },
+  {
+   "op": {
+    "op": "viewFilters",
+    "view": 0,
+    "filters": {
+     "or": [
+      "seiten > 3",
+      {
+       "not": [
+        "file.hasTag(\"x\")"
+       ]
+      }
+     ]
+    }
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    filters:\n      or:\n        - seiten > 3\n        - not:\n            - file.hasTag(\"x\")\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "viewFilters",
+    "view": 2,
+    "filters": null
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "globalFilters",
+    "filters": "file.ext == \"md\""
+   },
+   "text": "filters: file.ext == \"md\"\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "globalFilters",
+    "filters": null
+   },
+   "text": "formulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "formula",
+    "name": "h",
+    "expr": "if(gelesen, 1, 0)"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\n  h: if(gelesen, 1, 0)\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "formula",
+    "name": "f",
+    "expr": "seiten * 3"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 3\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "removeFormula",
+    "name": "f"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n    sort:\n      - property: seiten\n        direction: DESC\n    summaries:\n      seiten: Sum\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "addView",
+    "type": "kanban",
+    "name": "Neu"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n  - type: kanban\n    name: Neu\n"
+  },
+  {
+   "op": {
+    "op": "duplicateView",
+    "view": 0,
+    "name": "Kopie"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n  - type: table\n    name: Kopie\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n"
+  },
+  {
+   "op": {
+    "op": "deleteView",
+    "view": 1
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "moveView",
+    "from": 2,
+    "to": 0
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n"
+  },
+  {
+   "op": {
+    "op": "renameView",
+    "view": 0,
+    "name": "Alle Bücher"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Alle Bücher\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "viewOption",
+    "view": 1,
+    "key": "image",
+    "value": "note.cover"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n    image: note.cover\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "viewOption",
+    "view": 1,
+    "key": "cardSize",
+    "value": null
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "viewOption",
+    "view": 0,
+    "key": "rowHeight",
+    "value": "tall"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n    rowHeight: tall\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "displayName",
+    "prop": "note.seiten",
+    "name": "Seiten"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Doppelt\n  note.seiten:\n    displayName: Seiten\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "displayName",
+    "prop": "note.autor",
+    "name": ""
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  formula.f:\n    displayName: Doppelt\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  },
+  {
+   "op": {
+    "op": "displayName",
+    "prop": "formula.f",
+    "name": "Neu"
+   },
+   "text": "filters:\n  and:\n    - file.inFolder(\"Bücher\")\nformulas:\n  f: seiten * 2\n  g: autor.lower()\nproperties:\n  note.autor:\n    displayName: Autor:in\n  formula.f:\n    displayName: Neu\nviews:\n  - type: table\n    name: Tabelle\n    order:\n      - file.name\n      - autor\n      - seiten\n      - formula.f\n    sort:\n      - property: seiten\n        direction: DESC\n      - property: formula.f\n        direction: ASC\n    summaries:\n      seiten: Sum\n      formula.f: Average\n    columnSize:\n      note.autor: 200\n  - type: cards\n    name: Karten\n    groupBy:\n      property: status\n      direction: ASC\n    groupOrder:\n      - Offen\n      - Gelesen\n    cardSize: 250\n  - type: list\n    name: Liste\n    filters: gelesen == true\n    limit: 5\n"
+  }
+ ],
+ "fm": [
+  {
+   "s": {
+    "content": "---\nstatus: Offen\nseiten: 3\n---\nText\n",
+    "kind": "cell",
+    "key": "status",
+    "value": "Neu"
+   },
+   "content": "---\nstatus: Neu\nseiten: 3\n---\nText\n"
+  },
+  {
+   "s": {
+    "content": "---\nstatus: Offen\nseiten: 3\n---\nText\n",
+    "kind": "cell",
+    "key": "status",
+    "value": ""
+   },
+   "content": "---\nstatus:\nseiten: 3\n---\nText\n"
+  },
+  {
+   "s": {
+    "content": "---\nstatus: Offen\n---\nText\n",
+    "kind": "cell",
+    "key": "fehlt",
+    "value": ""
+   },
+   "content": "---\nstatus: Offen\n---\nText\n"
+  },
+  {
+   "s": {
+    "content": "---\nstatus: Offen\n---\nText\n",
+    "kind": "cell",
+    "key": "Status",
+    "value": "Groß"
+   },
+   "content": "---\nstatus: Groß\n---\nText\n"
+  },
+  {
+   "s": {
+    "content": "---\nliste: [a, b]\n---\n",
+    "kind": "cell",
+    "key": "liste",
+    "value": []
+   },
+   "content": "---\nliste:\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nliste: [a, b]\n---\n",
+    "kind": "cell",
+    "key": "liste",
+    "value": [
+     "x",
+     "y"
+    ]
+   },
+   "content": "---\nliste:\n  - x\n  - y\n---\n"
+  },
+  {
+   "s": {
+    "content": "Ohne Frontmatter\n",
+    "kind": "cell",
+    "key": "neu",
+    "value": 5
+   },
+   "content": "---\nneu: 5\n---\nOhne Frontmatter\n"
+  },
+  {
+   "s": {
+    "content": "---\na: 1\n---\n",
+    "kind": "cell",
+    "key": "ok",
+    "value": true
+   },
+   "content": "---\na: 1\nok: true\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nd: 2024-01-01\n---\n",
+    "kind": "cell",
+    "key": "d",
+    "value": "2025-02-03"
+   },
+   "content": "---\nd: 2025-02-03\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nstatus: Offen\nx: 1\n---\n",
+    "kind": "move",
+    "prop": "status",
+    "to": "Erledigt"
+   },
+   "content": "---\nstatus: Erledigt\nx: 1\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nstatus: Offen\nx: 1\n---\n",
+    "kind": "move",
+    "prop": "status",
+    "to": null
+   },
+   "content": "---\nx: 1\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nkat: [a]\n---\n",
+    "kind": "move",
+    "prop": "kat",
+    "to": "b"
+   },
+   "content": "---\nkat:\n  - b\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nverweis: \"[[Momo]]\"\n---\n",
+    "kind": "move",
+    "prop": "verweis",
+    "to": "[[Faust]]"
+   },
+   "content": "---\nverweis: \"[[Faust]]\"\n---\n"
+  },
+  {
+   "s": {
+    "content": "---\nn: 1\n---\n",
+    "kind": "move",
+    "prop": "n",
+    "to": 2
+   },
+   "content": "---\nn: 2\n---\n"
+  }
+ ],
+ "maps": {
+  "M1": {
+   "type": "map",
+   "cfg": {
+    "coordinatesProp": "note.ort",
+    "markerIconProp": "note.symbol",
+    "markerColorProp": "note.farbe",
+    "mapHeight": 400,
+    "defaultZoom": 4,
+    "center": null,
+    "maxZoom": 18,
+    "minZoom": 0,
+    "mapTiles": [],
+    "mapTilesDark": [],
+    "currentTileSetId": null
+   },
+   "markers": [
+    {
+     "path": "Orte/A.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": "star",
+     "color": "#ff0000"
+    },
+    {
+     "path": "Orte/B.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "red"
+    },
+    {
+     "path": "Orte/C.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--color-accent)"
+    },
+    {
+     "path": "Orte/D.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": "5",
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/H.md",
+     "at": [
+      -33.9,
+      151.2
+     ],
+     "icon": "map-pin",
+     "color": "var(--bases-map-marker-background)"
+    }
+   ],
+   "currentFile": "Karten.base"
+  },
+  "M2": {
+   "type": "map",
+   "cfg": {
+    "coordinatesProp": "note.ort",
+    "markerIconProp": null,
+    "markerColorProp": null,
+    "mapHeight": 400,
+    "defaultZoom": 7,
+    "center": [
+     10,
+     20
+    ],
+    "maxZoom": 24,
+    "minZoom": 3,
+    "mapTiles": [],
+    "mapTilesDark": [],
+    "currentTileSetId": null
+   },
+   "markers": [
+    {
+     "path": "Orte/A.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/B.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/C.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/D.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/H.md",
+     "at": [
+      -33.9,
+      151.2
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    }
+   ],
+   "currentFile": "Karten.base"
+  },
+  "M3": {
+   "type": "map",
+   "cfg": {
+    "coordinatesProp": "note.ort",
+    "markerIconProp": null,
+    "markerColorProp": null,
+    "mapHeight": 400,
+    "defaultZoom": 0,
+    "center": [
+     48.1,
+     11.5
+    ],
+    "maxZoom": 18,
+    "minZoom": 0,
+    "mapTiles": [],
+    "mapTilesDark": [],
+    "currentTileSetId": null
+   },
+   "markers": [
+    {
+     "path": "Orte/A.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/B.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/C.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/D.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/H.md",
+     "at": [
+      -33.9,
+      151.2
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    }
+   ],
+   "currentFile": "Karten.base"
+  },
+  "M4": {
+   "type": "map",
+   "cfg": {
+    "coordinatesProp": "note.ort",
+    "markerIconProp": null,
+    "markerColorProp": null,
+    "mapHeight": 400,
+    "defaultZoom": 12,
+    "center": null,
+    "maxZoom": 18,
+    "minZoom": 12,
+    "mapTiles": [
+     "https://a/{z}/{x}/{y}.png"
+    ],
+    "mapTilesDark": [
+     "https://style.json"
+    ],
+    "currentTileSetId": null
+   },
+   "markers": [
+    {
+     "path": "Orte/A.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/B.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/C.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/D.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/H.md",
+     "at": [
+      -33.9,
+      151.2
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    }
+   ],
+   "currentFile": "Karten.base"
+  },
+  "M5": {
+   "type": "map",
+   "cfg": {
+    "coordinatesProp": null,
+    "markerIconProp": null,
+    "markerColorProp": null,
+    "mapHeight": 400,
+    "defaultZoom": 4,
+    "center": null,
+    "maxZoom": 18,
+    "minZoom": 0,
+    "mapTiles": [],
+    "mapTilesDark": [],
+    "currentTileSetId": null
+   },
+   "markers": [
+    {
+     "path": "Orte/A.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/B.md",
+     "at": [
+      52.5,
+      13.4
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/C.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/D.md",
+     "at": [
+      48.1,
+      11.5
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    },
+    {
+     "path": "Orte/H.md",
+     "at": [
+      -33.9,
+      151.2
+     ],
+     "icon": null,
+     "color": "var(--bases-map-marker-background)"
+    }
+   ],
+   "currentFile": "Karten.base"
+  }
+ }
+}

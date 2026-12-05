@@ -1,0 +1,74 @@
+/* The app hands its theme over as CSS variables on <html> (vault.ready / vault.onTheme); fallbacks for a plain browser. */
+:root {
+  color-scheme: dark;
+  --gap: 14px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--bg, #14151b);
+  color: var(--text, #e8e8ef);
+  font: 14px/1.5 var(--font-ui, system-ui, sans-serif);
+}
+.dash { max-width: 980px; margin: 0 auto; padding: 20px 16px 40px; display: grid; gap: var(--gap); grid-template-columns: 1fr 1fr; }
+.dash-head { grid-column: 1 / -1; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+h1 { margin: 0; font-size: 22px; font-weight: 650; }
+h2 { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; color: var(--text-muted, #a0a0b0); }
+.muted { margin: 2px 0 0; color: var(--text-muted, #a0a0b0); }
+.faint { color: var(--text-faint, #70707e); }
+.card {
+  background: var(--bg-secondary, #1b1c24);
+  border: 1px solid var(--border, #2c2d38);
+  border-radius: var(--radius-lg, 12px);
+  padding: 14px 16px;
+  box-shadow: var(--shadow, none);
+  min-width: 0;
+}
+#recent { grid-column: 1 / -1; }
+.btn {
+  font: inherit; color: var(--text, inherit); background: var(--bg-elevated, #23242e);
+  border: 1px solid var(--border, #2c2d38); border-radius: var(--radius-md, 8px); padding: 5px 12px; cursor: pointer;
+}
+.btn:hover { background: var(--bg-hover, #2a2b36); }
+.btn[aria-pressed="true"] { background: var(--accent, #7c6cff); color: var(--accent-contrast, #fff); border-color: transparent; }
+.btn:focus-visible, .chip:focus-visible { outline: 2px solid var(--accent, #7c6cff); outline-offset: 2px; }
+
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.stat { background: var(--bg-elevated, #23242e); border-radius: var(--radius-md, 8px); padding: 10px; text-align: center; }
+.stat b { display: block; font-size: 22px; line-height: 1.2; color: var(--accent-text, var(--accent, #9d90ff)); }
+.stat span { font-size: 12px; color: var(--text-muted, #a0a0b0); }
+.stat.is-due b { color: var(--warning, #e0a040); }
+.stats > .empty, .stats > .error { grid-column: 1 / -1; }
+
+.chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; max-width: 100%;
+  font: inherit; color: var(--text, inherit); background: var(--bg-elevated, #23242e);
+  border: 1px solid var(--border, #2c2d38); border-radius: 999px; padding: 3px 10px 3px 4px; min-height: 28px; cursor: pointer;
+}
+.chip:hover { background: var(--bg-hover, #2a2b36); }
+.chip[aria-pressed="true"] { border-color: var(--accent, #7c6cff); background: var(--bg-active, #2f2c4a); }
+.chip .ini { width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 700; background: var(--accent, #7c6cff); color: var(--accent-contrast, #fff); flex: none; }
+.chip .name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tag { font-size: 11px; color: var(--text-faint, #70707e); }
+
+.rows { list-style: none; margin: 0; padding: 0; }
+.rows li { display: flex; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px solid var(--border, #2c2d38); min-width: 0; }
+.rows li:first-child { border-top: 0; }
+.rows .title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rows .where { color: var(--text-muted, #a0a0b0); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 35%; }
+.rows .when { color: var(--text-faint, #70707e); font-size: 12px; white-space: nowrap; }
+.empty { color: var(--text-muted, #a0a0b0); margin: 0; }
+.error { color: var(--danger, #e05a5a); margin: 0; }
+
+body.compact .dash { gap: 8px; padding-top: 12px; }
+body.compact .card { padding: 10px 12px; }
+body.compact .rows li { padding: 4px 0; }
+body.compact .stat { padding: 6px; }
+body.compact .stat b { font-size: 18px; }
+
+@media (max-width: 640px) {
+  .dash { grid-template-columns: 1fr; }
+  .rows .where { display: none; }
+}
+.chip:not(:has(.ini)) { padding-left: 12px; }

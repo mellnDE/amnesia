@@ -1,0 +1,20 @@
+{
+  "name": "Vault",
+  "short_name": "Vault",
+  "description": "Selbst gehostete Notizen – Obsidian-kompatibel",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1e1e24",
+  "theme_color": "#1e1e24",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "shortcuts": [
+    { "name": "Heutige Notiz", "short_name": "Heute", "description": "Tagesnotiz im zuletzt geöffneten Vault", "url": "./#/today", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Neue Notiz", "short_name": "Neu", "description": "Neue Notiz im zuletzt geöffneten Vault", "url": "./#/new", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Ask AI", "short_name": "Ask AI", "description": "Neuer Chat mit der KI", "url": "./#/ai", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Startseite", "short_name": "Start", "description": "Vaults, Suche und Widgets", "url": "./#/", "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

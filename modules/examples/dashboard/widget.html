@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Widget</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/api/v1/module-sdk/v1.js"></script>
+  <script type="module" src="widget.js"></script>
+</head>
+<body class="compact">
+  <main class="dash widget-dash" aria-busy="true">
+    <section class="card" aria-labelledby="w-learn-title">
+      <h2 id="w-learn-title">Lernen</h2>
+      <div class="stats" id="w-learn"></div>
+    </section>
+    <section class="card" aria-labelledby="w-recent-title">
+      <h2 id="w-recent-title">Zuletzt geöffnet</h2>
+      <ul class="rows" id="w-recent"></ul>
+    </section>
+  </main>
+</body>
+</html>

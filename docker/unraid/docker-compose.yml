@@ -1,0 +1,185 @@
+# Vault Server 2.37.0 – Stack für den Unraid Compose Manager
+#
+# Voraussetzung: Quellcode-Archiv nach /mnt/user/appdata/vault-server/source entpackt
+# (siehe README.md). Anderer Ort: VAULT_SOURCE in der ENV des Stacks setzen.
+# Der erste "Compose Up" baut das Image (einige Minuten).
+
+services:
+  vault:
+    build:
+      context: ${VAULT_SOURCE:-/mnt/user/appdata/vault-server/source}
+      dockerfile: docker/Dockerfile
+      args:
+        VERSION: "2.37.0"
+    image: vault-server:2.37.0
+    container_name: vault-server
+    restart: unless-stopped
+    ports:
+      - "${VAULT_PORT:-5141}:5141"
+    environment:
+      TZ: ${TZ:-Europe/Berlin}
+      # Besitzer der Daten in appdata (Unraid-Standard: nobody:users = 99:100)
+      PUID: ${PUID:-99}
+      PGID: ${PGID:-100}
+      # Hinter einem Reverse Proxy (NPM, SWAG, Traefik …): echte Client-IP und HTTPS-Erkennung.
+      # Das Session-Cookie wird automatisch "Secure", wenn der Proxy per HTTPS anfragt.
+      TRUST_PROXY: ${TRUST_PROXY:-true}
+      COOKIE_SECURE: ${COOKIE_SECURE:-auto}
+      # Optional: Admin beim allerersten Start ohne Einrichtungsassistent anlegen
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      # Vault-Import aus Archiven
+      IMPORT_MAX_UPLOAD_MB: ${IMPORT_MAX_UPLOAD_MB:-500}
+      IMPORT_MAX_EXTRACTED_MB: ${IMPORT_MAX_EXTRACTED_MB:-2048}
+      # Kartenansicht in Bases: Kachel-Server (leer = Karten aus)
+      MAP_TILE_URL: ${MAP_TILE_URL-https://tiles.openfreemap.org/styles/bright}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      # Ask AI: Schlüssel für die verschlüsselten API-Keys (leer = automatisch in /data/secret.key)
+      AI_SECRET_KEY: ${AI_SECRET_KEY:-}
+      # NUR ZUM TESTEN: "1" schaltet bei Claude-Abo-Verbindungen „Gehört zu: Alle“ frei.
+      # Anthropic erlaubt die Weitergabe eines Abos an andere nicht – im Echtbetrieb leer lassen.
+      AI_CLAUDE_SHARE_ALL: ${AI_CLAUDE_SHARE_ALL:-}
+      # NUR ZUM TESTEN: "1" schaltet bei Gemini-Abo-Verbindungen (Antigravity CLI) „Gehört zu: Alle“ frei.
+      AI_ANTIGRAVITY_SHARE_ALL: ${AI_ANTIGRAVITY_SHARE_ALL:-}
+      # NUR ZUM TESTEN: "1" schaltet bei ChatGPT-Abo-Verbindungen „Gehört zu: Alle“ frei.
+      AI_CHATGPT_SHARE_ALL: ${AI_CHATGPT_SHARE_ALL:-}
+      # Ask AI: Sandbox für Skripte von Skills (Dienst "sandbox" unten; leer = Skripte aus)
+      SANDBOX_SOCKET: ${SANDBOX_SOCKET-/sandbox/run.sock}
+      # 2.37: Isolierter Runner für Modul-Backends (Dienst "module-runner" unten)
+      MODULE_RUNNER_SOCKET: ${MODULE_RUNNER_SOCKET-/module-runner/run.sock}
+      MODULE_PROXY_SOCKET: ${MODULE_PROXY_SOCKET-/module-proxy/proxy.sock}
+      # Ask AI: öffentliche Adresse (OAuth-Rückkehr bei MCP-Servern); leer = aus der Anfrage
+      PUBLIC_URL: ${PUBLIC_URL:-}
+    # Ask AI mit Ollama/llama.cpp auf dem Unraid-Host: erreichbar als http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Datenbank, Vault-Ordner (data/vaults/<id> – normales Markdown, z. B. per SMB mit Obsidian öffnen)
+      - ${VAULT_DATA:-/mnt/user/appdata/vault-server/data}:/data
+      # Socket der Sandbox (nur diese beiden Container teilen das Volume)
+      - sandbox-sock:/sandbox
+      # Socket & Proxy-Socket des Modul-Runners (nur diese beiden Container teilen die Volumes)
+      - module-runner-sock:/module-runner
+      - module-proxy-sock:/module-proxy
+    # Chromium (PDF-Export) braucht etwas mehr Shared Memory als die Docker-Vorgabe.
+    shm_size: 256m
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    labels:
+      net.unraid.docker.webui: "http://[IP]:[PORT:5141]/"
+      # Icon im Unraid-Dashboard (Unraid-IP eintragen, Container muss laufen):
+      # net.unraid.docker.icon: "http://192.168.1.10:5141/icon-512.png"
+
+  # Sandbox für Skripte von KI-Skills (2.14): ohne Netz, schreibgeschützt, ohne Rechte, mit Limits.
+  # Wer keine Skripte ausführen will, entfernt diesen Dienst und setzt SANDBOX_SOCKET leer.
+  sandbox:
+    build:
+      context: ${VAULT_SOURCE:-/mnt/user/appdata/vault-server/source}
+      dockerfile: docker/sandbox/Dockerfile
+      args:
+        VERSION: "2.37.0"
+    image: vault-sandbox:2.37.0
+    container_name: vault-sandbox
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    cap_drop:
+      - ALL
+    # 2.24 (T1-01): nur damit der Runner (root) jeden Lauf unter einer eigenen uid startet und den Socket-Ordner
+    # besitzt; fremder Code läuft danach ohne jede Capability.
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 1g
+    pids_limit: 128
+    cpus: 1.0
+    volumes:
+      - sandbox-sock:/sandbox
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  # Isolierter Runner für Backend-Code installierter Module (2.37): ohne Netz, schreibgeschützt, mit Limits.
+  module-runner:
+    build:
+      context: ${VAULT_SOURCE:-/mnt/user/appdata/vault-server/source}
+      dockerfile: docker/module-runner/Dockerfile
+      args:
+        VERSION: "2.37.0"
+    image: vault-module-runner:2.37.0
+    container_name: vault-module-runner
+    restart: unless-stopped
+    network_mode: none
+    read_only: true
+    tmpfs:
+      - /tmp:size=256m,mode=1777
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETUID
+      - SETGID
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    pids_limit: 128
+    cpus: 1.0
+    volumes:
+      - module-runner-sock:/module-runner
+      - module-proxy-sock:/module-proxy
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  # Optional (Beta 2.18): Sprachdienste für den Live-Modus auf der GPU. Ohne sie läuft die Sprache eingebaut im
+  # Container (Parakeet und Piper auf dem Prozessor; Modelle unter Administration → KI → Live-Modus laden).
+  # Zum Einschalten die Zeilen unten auskommentieren; braucht die Nvidia-Treiber-App von Unraid. Danach im Admin:
+  #   Spracherkennung „Sprachdienst“: http://vault-voice:8000/v1, Modell deepdml/faster-whisper-large-v3-turbo-ct2
+  #   Sprachausgabe „Sprachdienst“, eigene Adresse: http://vault-voice-tts:8091/v1,
+  #   Modell Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice, Stimmen "vivian, ryan, serena, aiden"
+  # Die GPU teilen sie sich mit Ollama: faster-whisper large-v3-turbo int8 rund 1,5 GB, Qwen3-TTS gut 4 GB plus
+  # Reserve (die Anteile bei --stage-overrides sind ein Startpunkt, noch nicht gemessen).
+  # voice:
+  #   image: ghcr.io/speaches-ai/speaches:0.9.0-rc.3-cuda
+  #   container_name: vault-voice
+  #   restart: unless-stopped
+  #   environment:
+  #     PRELOAD_MODELS: '["deepdml/faster-whisper-large-v3-turbo-ct2"]'
+  #     WHISPER__COMPUTE_TYPE: int8_float16
+  #     STT_MODEL_TTL: "-1"
+  #     LOG_LEVEL: info
+  #     NVIDIA_VISIBLE_DEVICES: all
+  #   runtime: nvidia
+  #   volumes:
+  #     - /mnt/user/appdata/vault-server/voice-models:/home/ubuntu/.cache/huggingface/hub
+  # voice-tts: Qwen3-TTS auf vLLM-Omni. Temperatur (2.18.1, R-2): Die ruhigere Stimme mit 0,6 gilt nur für den eigenen
+  # Server docker/qwen-tts/ (QWEN_TTS_TEMPERATURE); für vLLM-Omni ist kein Sampling-Feld dokumentiert, hier gilt die
+  # Vorgabe des Modells (0,9).
+  # voice-tts:
+  #   image: vllm/vllm-omni:v0.30.0
+  #   container_name: vault-voice-tts
+  #   restart: unless-stopped
+  #   command: ["vllm", "serve", "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice", "--omni", "--port", "8091", "--trust-remote-code", "--enforce-eager", "--stage-overrides", '{"0":{"gpu_memory_utilization":0.3},"1":{"gpu_memory_utilization":0.1}}']
+  #   ipc: host
+  #   environment:
+  #     NVIDIA_VISIBLE_DEVICES: all
+  #   runtime: nvidia
+  #   volumes:
+  #     - /mnt/user/appdata/vault-server/voice-tts-models:/root/.cache/huggingface
+
+volumes:
+  sandbox-sock:
+  module-runner-sock:
+  module-proxy-sock:

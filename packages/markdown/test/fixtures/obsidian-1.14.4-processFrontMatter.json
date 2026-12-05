@@ -1,0 +1,90 @@
+[
+ {
+  "src": "---\ntags: [buch, klassiker]\nliste:\n- a\n- b\nleer: []\ndatum: 2023-01-15\nzeit: 2025-05-01T14:30:00\nzahl: \"300\"\nbool: yes\nja: true\nnull1: null\nnull2: ~\nnull3:\nobj:\n  a: 1\n  b: [x, y]\nlang: \"Ein sehr langer Text der weit über achtzig Zeichen hinausgeht damit man sieht ob Obsidian umbricht oder nicht\"\nmulti: |\n  Zeile 1\n  Zeile 2\nsonder: \"a: b\"\nraute: \"#tag\"\nlink: \"[[Dune]]\"\nzahl2: 1.50\nhex: 0x10\nokt: 012\nexp: 1e3\nunicode: \"Ödipus\"\nquote: \"it's\"\nleerstr: \"\"\nspace: \" x \"\n---\nText\n",
+  "set": {
+   "neu": "x"
+  },
+  "remove": [],
+  "out": "---\ntags:\n  - buch\n  - klassiker\nliste:\n  - a\n  - b\nleer: []\ndatum: 2023-01-15\nzeit: 2025-05-01T14:30:00\nzahl: \"300\"\nbool: yes\nja: true\nnull1:\nnull2:\nnull3:\nobj:\n  a: 1\n  b:\n    - x\n    - y\nlang: Ein sehr langer Text der weit über achtzig Zeichen hinausgeht damit man sieht ob Obsidian umbricht oder nicht\nmulti: |\n  Zeile 1\n  Zeile 2\nsonder: \"a: b\"\nraute: \"#tag\"\nlink: \"[[Dune]]\"\nzahl2: 1.5\nhex: 16\nokt: 12\nexp: 1000\nunicode: Ödipus\nquote: it's\nleerstr: \"\"\nspace: \" x \"\nneu: x\n---\nText\n"
+ },
+ {
+  "src": "---\nstatus: Offen\n---\n",
+  "set": {
+   "neu": "x"
+  },
+  "remove": [],
+  "out": "---\nstatus: Offen\nneu: x\n---\n"
+ },
+ {
+  "src": "---\nliste:\n  - a\n  - b\n---\n",
+  "set": {
+   "neu": "x"
+  },
+  "remove": [],
+  "out": "---\nliste:\n  - a\n  - b\nneu: x\n---\n"
+ },
+ {
+  "src": "---\nstatus: x\n---\nText\n",
+  "set": {},
+  "remove": [
+   "status"
+  ],
+  "out": "Text\n"
+ },
+ {
+  "src": "Text\n",
+  "set": {
+   "status": "x"
+  },
+  "remove": [],
+  "out": "---\nstatus: x\n---\nText\n"
+ },
+ {
+  "src": "",
+  "set": {
+   "status": "x"
+  },
+  "remove": [],
+  "out": "---\nstatus: x\n---\n"
+ },
+ {
+  "src": "---\r\nstatus: x\r\n---\r\nText\r\n",
+  "set": {
+   "status": "y"
+  },
+  "remove": [],
+  "out": "---\r\nstatus: y\n---\r\nText\r\n"
+ },
+ {
+  "src": "---\n---\nText\n",
+  "set": {
+   "a": 1
+  },
+  "remove": [],
+  "out": "---\na: 1\n---\nText\n"
+ },
+ {
+  "src": "---\nx: 1\n---\n",
+  "set": {
+   "l": [
+    "a"
+   ],
+   "e": [],
+   "n": null,
+   "s": "",
+   "d": "2024-01-01",
+   "num": "5"
+  },
+  "remove": [],
+  "out": "---\nx: 1\nl:\n  - a\ne: []\nn:\ns: \"\"\nd: 2024-01-01\nnum: \"5\"\n---\n"
+ },
+ {
+  "src": "---\nstatus: \"Offen\"\nautor: 'Goethe'\nleer: \"\"\n# Kommentar\nseiten: 5   # inline\n---\nText\n",
+  "set": {
+   "status": "Neu",
+   "leer": "x"
+  },
+  "remove": [],
+  "out": "---\nstatus: Neu\nautor: Goethe\nleer: x\nseiten: 5\n---\nText\n"
+ }
+]
