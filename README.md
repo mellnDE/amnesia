@@ -27,7 +27,7 @@
 ## Feature Overview
 
 - **Obsidian-Compatible `.md` Vaults & Live CRDT Sync** — Plain folders under `/data/vaults/<id>` with `.vault/` & `.obsidian/` support, external file-watcher sync, Yjs/Hocuspocus live cursors, wikilinks, backlinks, Discord/Teams-style `:emoji:` autocomplete & direct `:shortcode:` replacement, password-protected notes/folders, and per-vault/start-page full settings editing.
-- **Interactive Vault Graph & Global Multi-Vault Graph** — Explore relationships inside any vault with Local/Global graph modes, Obsidian filter queries, folder/tag color groups, interactive legend chips, chronological Timelapse playback, and physics controls—plus a theme-adaptive global multi-vault graph across every vault.
+- **Global Vault Graph (`Shift + ⌘ + G` / `Shift + Ctrl + G`) & Per-Vault Graph** — Open the interactive global multi-vault graph from anywhere in amnesia via shortcut or the top-bar Orbit button (adapting visually to your active theme as a 3D galaxy, Knowledge Tree, Honeycomb, or floating Glass Bubbles), alongside a per-vault `Graph` tab with Local/Global modes, Obsidian filters, color groups, Timelapse playback, and physics controls.
 - **Bases (`.base` Database Views)** — Query note frontmatter and tags across **Table**, **Cards**, **List**, **Kanban**, and **Map** (`MapLibre GL`) views with formulas, filter builders, summaries, inline cell editing, and CSV/Markdown/HTML/PDF export.
 - **Six Visual Themes, Spaces & Start Widgets** — Expressive **Space**, **Honey**, **Leaf**, **Frutiger Aero**, **Channels**, and **Classic** themes in light & dark modes, customizable accent colors, multi-tab **Spaces**, Spotlight command search (`⌘K` / `Ctrl+K`), quick vault creation directly from any group `…` menu, and configurable Start Page widgets.
 - **Ask AI, Personal Subscriptions & Quotas** — Bring server-wide or admin-enabled personal subscriptions (**Claude**, **Google Gemini / Antigravity**, **ChatGPT / OpenAI**) and API keys (**Anthropic**, **Gemini**, **Ollama**, or any **OpenAI-compatible** endpoint) side by side with live quota/rate-limit bars, usage tracking, web search, memory, autonomous `/goal` loops, sandboxed Skills, MCP tools, interactive `vault-ui` mini-apps, and low-latency Live Voice.
@@ -46,12 +46,24 @@ amnesia keeps every note as plain Markdown on disk while giving teams and device
 
 ![Vault Editor, Properties & Backlinks](docs/assets/screenshots/vault-editor.png)
 
-### Vault Graph (Per-Vault & Multi-Vault)
+### Global Vault Graph (`Shift + ⌘ + G` / `Shift + Ctrl + G`)
 
-Visualize how ideas, runbooks, architecture decisions, and tags connect—both inside a single vault and across your entire amnesia instance:
+Press **`Shift + ⌘ + G`** (`Shift + Ctrl + G` on Linux/Windows) or click the **Orbit** icon in the top bar from anywhere inside amnesia to launch the **Global Vault Graph** across every vault, folder, note, and optional course in your workspace:
 
-- **Per-Vault Graph (`Graph` tab)**: Toggle between **Global** vault overview and focused **Local** neighborhoods (depth 1–3), filter with `path:`, `file:`, `tag:#`, or `-` exclusions, color nodes by folder, tag, or custom search rules, click legend chips to isolate clusters, replay note creation chronologically with **Timelapse**, tune force-directed physics, and export high-res PNG snapshots.
-- **Global Multi-Vault Graph (`Orbit` in top bar)**: Adapts visually to your active theme—a 3D cosmic galaxy in **Space**, glowing hexagonal cells in **Honey**, a blooming Knowledge Tree in **Leaf**, floating glass orbs in **Frutiger Aero**, or a crisp node network in **Classic** & **Channels**.
+- **Instant Cross-Vault Navigation**: Fly, pan, and zoom through your entire knowledge universe centered on `amnesia`, click any vault hub, folder, or note node to jump straight into it, toggle **Show courses** to include learning vaults, and pause/resume ambient motion with `Space`.
+- **Live Updates**: Background polling gently morphs the graph into place whenever vaults or notes change without closing your view.
+
+![Global Vault Graph — Space 3D Galaxy (Shift+Cmd+G)](docs/assets/screenshots/vault-graph-space.png)
+
+Depending on your active theme, the Global Vault Graph transforms its entire visual metaphor automatically:
+
+| Leaf — Living Knowledge Tree | Honey — Connected Honeycomb | Frutiger Aero — Glass Bubbles |
+| :---: | :---: | :---: |
+| ![Global Vault Graph in Leaf Theme (Knowledge Tree)](docs/assets/screenshots/vault-graph-leaf.png) | ![Global Vault Graph in Honey Theme (Honeycomb)](docs/assets/screenshots/vault-graph-honey.png) | ![Global Vault Graph in Frutiger Aero Theme (Glass Bubbles)](docs/assets/screenshots/vault-graph-aero.png) |
+
+#### Per-Vault Interactive Graph (`Graph` Tab)
+
+Inside any individual vault, open the **`Graph`** tab to explore wikilink and tag neighborhoods in depth—toggle between **Global** vault overview and **Local** depth (1–3 hops), filter with `path:`, `file:`, `tag:#`, or `-` exclusions, color nodes by folder, tag, or custom rules, isolate clusters via legend chips, replay note creation chronologically with **Timelapse**, tune force-directed physics, and export high-res PNG snapshots.
 
 ![Per-Vault Interactive Graph View](docs/assets/screenshots/vault-graph.png)
 
